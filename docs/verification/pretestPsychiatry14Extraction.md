@@ -1,5 +1,7 @@
 # PreTest Psychiatry 14 — extraction completion
 
+The later requested clinical/editorial review is complete as of **2026-12-03**:500 approved bilingual revisions with explanations and short sources, no pending decisions. [Completion record and access limits](../../import_data/extracted_and_reviewed/pretest_psychiatry14_ar/review/clinical_completion_2026_12_03.json). All500 offline artifact/preservation checks passed;application import and Arabic/RTL rendering remain unverified. The extraction chronology below describes the earlier source-faithful edition;approved clinical wording now takes precedence in delivery.
+
 The authorized offline extraction, direct Arabic translation and chapter delivery are **complete as of 2026-11-04**. After the requested application-limit increase, all source option banks and full shared explanations reach the exports. The offline verifier passes the current files.
 
 ## Delivery and source

@@ -43,7 +43,7 @@ Keep independent clinical verification distinct from checking what the book prin
 
 Match evidence to the exact instrument, edition, diagnostic definition and task named in the question. A broader examination, modified scale, or prevalence of symptoms is not interchangeable with the specified test or diagnosed disorder. Separate confirming a test's contents from evidence about which findings emerge early; do not infer a universal ranking from unrelated study populations.
 
-Put every substantive correction or qualification in the affected question's explanation in each delivered language, with a concise reference. A separate review ledger alone is insufficient. Explain whether the finding is a confirmed error, conditional answer, unsupported generalization or unresolved ambiguity. Do not turn an exception-dependent answer into a categorically wrong one. Read the evidence-record guidance for access limits and population/jurisdiction applicability.
+Put every substantive correction or qualification in the affected question's explanation in each delivered language, with a concise reference. A separate review ledger alone is insufficient. Explain whether the finding is a confirmed error, conditional answer, unsupported generalization or unresolved ambiguity. Do not turn an exception-dependent answer into a categorically wrong one. Read the evidence-record guidance for access limits and population/jurisdiction applicability. When a reference mixes conflicting or superseded recommendations, follow its internal-disagreement guidance rather than claiming uniform corroboration.
 
 ## Verify closure
 

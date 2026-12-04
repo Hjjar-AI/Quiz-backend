@@ -1,25 +1,34 @@
 # Django remaining work
 
-## 2026-11-28 PreTest 14 current-evidence review
+## Current seven-exam reference recheck
 
-- Stopped at the user-requested boundary before Chapter4/Q175. All current delivery records pass offline checks;88 approved revisions delivered and192 complete English source units read. Finish unresolved clinical/explanation work in the already-read chapters before claiming completion; see [Chapter3 findings](../import_data/extracted_and_reviewed/pretest_psychiatry14_ar/review/clinical_chapter3_remaining_findings.json). Resume beyond the boundary only when requested.
-- Check all 500 delivery records and distinguish completed extraction/translation from current clinical review. Recheck the source-note queue first against retained Kaplan and appropriate PubMed/StatPearls/official evidence; save bilingual explanations with short sources and ask before substantive clinical changes. Preserve original book/authoring, UUIDs and cases; record coverage by question. No application import, suites/builds, migrations or version work.
+- The December 3 baseline contains 437 selected rows across seven collections. The July 2019 checkpoint covers its 98 baseline rows, including the approved Q84/Q87 repairs, and preserves the source-access limits. The later collection-specific reports record progress for the other exams, including study rows added after the baseline. [Baseline and July 2019 checkpoint](../import_data/review_runs/exams_2026_12_03/checkpoint.json).
+- January 2024 and Ibn Rushd have completed the question-by-question reference review of 105 study rows. All 13 January and five Ibn Rushd edits are delivered. The two January navigation displays have been refreshed. All 12 incomplete January recalls now have approved cited study versions, bringing January to 87 rows. Recovering the original questions still requires fuller source material. [New study questions](../import_data/extracted_and_reviewed/january_2024/review/remaining_12_study_delivery_2026-12-04.txt). Live import and Arabic rendering remain unverified. [January review](../import_data/extracted_and_reviewed/january_2024/review/all_questions_recheck_2026-12-04.txt) · [Ibn Rushd review](../import_data/extracted_and_reviewed/ibn_rushd_exam/review/all_questions_recheck_2026-12-04.txt).
 
-## 2026-11-28 print_out_pdf source gaps
+## PreTest14 remaining verification
 
-- Review/delivery is complete with 45 cited study rows and 40 canonical references. Q42/45/46/48/49/50/61/62/66/68/69/77/89/96/99 need fuller originals; no pending editorial decisions. [Review and recovery limits](../import_data/extracted_and_reviewed/print_out_pdf_group/README.md). Live import/updates and Arabic/RTL verification remain unperformed and separately scoped.
+- The requested500-question evidence/editorial pass is complete;all approvals, bilingual explanations and short sources are delivered, with no pending decisions. Application/database import,existing-UUID update behavior and Arabic/RTL rendering remain unperformed and separately scoped. [Completion and evidence limits](../import_data/extracted_and_reviewed/pretest_psychiatry14_ar/review/clinical_completion_2026_12_03.json). No suite/build/migration/version work was performed.
+
+## Printout runtime verification
+
+- All 60 study questions are delivered offline, including 15 approved versions for incomplete recalls. The originals remain preserved. The approved Q47 wording edit is delivered. Live import and Arabic rendering remain unverified. [Delivery and preservation checks](../import_data/extracted_and_reviewed/print_out_pdf_group/review/deferred_study_delivery_2026_12_04.json).
 
 ## 2026-11-28 July 2015 follow-up
 
-- Offline review/delivery is complete: 100 canonical study rows, no pending editorial decisions. Live import, updates to already imported UUIDs and Arabic/RTL verification remain unperformed and separately scoped. [Reviewed collection](../import_data/extracted_and_reviewed/psychiatry_july2015_ar/README.md).
+- Offline review and delivery are complete for 100 canonical study rows, including the 18 approved December reference corrections. The completed July 2015 revisions remain delivered. The approved full-bank wording edits to abridgment Q12, Q30 and Q48 are delivered. Live import, updates to already imported UUIDs and Arabic/RTL verification remain unperformed and separately scoped. [Reviewed collection](../import_data/extracted_and_reviewed/psychiatry_july2015_ar/README.md).
 
 ## 2026-11-27 fourth-year April 2015 source gaps
 
-- The 31 deferred originals need fuller sources or separately proposed study versions. All 43 approved dispositions are applied; no pending decisions. Live import and Arabic rendering remain unperformed. [64-row reviewed delivery and limits](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/README.md).
+- All ten refinements from the all-question pass are applied, including the fixes for Q24, Q34, Q43, Q87, Q89 and Q90. [95-item post-delivery review](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/review/all_questions_recheck_2026-12-04.txt).
+- The deferred review covers all 31 records. All 24 approved study versions are delivered. The last seven were completed in the later review below. [Arabic proposals and source observations](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/review/deferred_followup_2026-12-04.txt).
+- The [seven remaining originals review](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/review/remaining_seven_review_2026-12-04.txt) records all seven approved and delivered Arabic study versions. Q92–96 lack source pages and remain outside the collection.
+- All nine approved December question and explanation revisions are delivered offline. The reference report records the original findings and evidence limits. [Item-level findings and limits](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/review/reference_recheck_2026-12-04.txt).
+- All 95 available units have reviewed study versions. Live import and Arabic rendering remain unperformed. [95-row reviewed delivery and source limits](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/README.md).
 
 ## 2026-11-27 July 2024 recall review
 
-- All 25 approved study versions applied; no pending editorial decisions. The 52 remaining notes need fuller originals; do not infer missing banks/keys.
+- The full review, six refinements, and all 52 newly authored four-choice study versions are delivered. The collection has 77 verified study rows. [Full review](../import_data/extracted_and_reviewed/july_2024/review/all_questions_recheck_2026-12-04.txt).
+- Recovering the original MCQ banks requires fuller source material. Live import and Arabic rendering remain unverified. [52-item study delivery](../import_data/extracted_and_reviewed/july_2024/review/remaining_52_study_delivery_2026-12-04.txt).
 
 ## 2026-11-27 Ibn Rushd exam verification
 
@@ -27,8 +36,8 @@
 
 ## 2026-11-25 additional-source verification and source gaps
 
-- Offline extraction of all nine staged groups and bounded image/question overlap comparison are complete: [280 additional rows; recommended 437 canonical exam rows](../import_data/README.md). Each actual exam remains isolated; current collection locations and reviewed status are recorded in the index. July 2015 now uses the explicitly approved reviewed versions; original source snapshots are preserved. The 2019 approved records remain unchanged; the recommended separate 2019 view selects 98 unique rows.
-- The 110 remaining deferred source appearances need fuller source material, unambiguous keys or a separately requested editorial review before grading; they include 52 July 2024 incomplete notes. Fourth-year April 2015 lacks Q92–96, with partial Q56/Q91 and an inferred Q97 continuation. July 2015’s ten formerly deferred units now have explicitly approved study versions/reviewer keys; original gaps remain preserved. No missing material/medical answers were invented. Clinical review of the other source collections and optional live import/Arabic/RTL verification remain unperformed; no application/database write, suite/build, migration or version work is authorized by this record.
+- Offline extraction of all nine staged groups and bounded image/question overlap comparison are complete: [390 additional rows; 547 canonical exam rows in the current selection](../import_data/README.md). Each actual exam remains isolated; current collection locations and reviewed status are recorded in the index. July 2015 now uses the explicitly approved reviewed versions; original source snapshots are preserved. The 2019 approved records remain unchanged; the recommended separate 2019 view selects 98 unique rows.
+- Twelve incomplete January originals are preserved with separate study keys in the delivered study edition. Recovery of the originals requires fuller source material. Fourth-year April 2015 lacks Q92–96, with partial originals at Q56/Q91 and an inferred Q97 continuation. An approved study version of Q56 is delivered. July 2015’s ten formerly deferred units now have explicitly approved study versions/reviewer keys; original gaps remain preserved. No missing material/medical answers were invented. Clinical review of the other source collections and optional live import/Arabic/RTL verification remain unperformed; no application/database write, suite/build, migration or version work is authorized by this record.
 
 ## 2026-11-25 July 2019 psychiatry extraction verification
 

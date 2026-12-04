@@ -75,7 +75,7 @@ Use keywords, Arabic normalization and similarity to retrieve candidates, then c
 
 A matching incomplete note may corroborate wording without recovering any missing options. Read annotations such as “we guessed” or “nobody knew”: agreement with a student guess does not create an authoritative key. Save this evidence and keep unsupported claims deferred rather than carrying confidence from a cleaner copy.
 
-If an edited study edition is authorized, a surviving supported statement may become a useful true/false item. Distinguish three outcomes: recovered original, reduced bank of actual source choices, and new edited study exercise. The latter does not recover the original stem, absent exception or key. Where a decision is needed, present the exact proposed wording, choices, answer, explanation and references before applying it; reuse existing authorization rather than adding a new approval gate. Preserve the incomplete original and mark the derived exercise explicitly. Dropping placeholders is not permission to invent their replacements or guess which missing option was correct.
+An authorized study edition may use true/false or newly authored multiple-choice questions. For a new multiple-choice question, choose a supported learning objective and check that it adds a distinct task within the selected bank. When a recall contains an unverified claim, base the new task on a supported concept from the topic. Store the study answer and the original answer annotation in separate fields. Leave the original key absent if none was supplied. Distinguish three outcomes: recovered original, reduced bank of actual source choices, and new edited study exercise. The latter does not recover the original stem, absent exception or key. Where a decision is needed, present the exact proposed wording, choices, answer, explanation and references before applying it; reuse existing authorization rather than adding a new approval gate. Preserve the incomplete original and mark the derived exercise explicitly. Dropping placeholders is not permission to invent their replacements or guess which missing option was correct.
 
 ### Answer guides
 
@@ -92,6 +92,8 @@ Before recovering a key from a repeated copy, compare the whole prompt/directive
 Distinguish duplicate files, repeated page content and repeated assessment units. Hash equality proves identical bytes; decoded-pixel equality can identify image copies differing only in metadata. Similarity/OCR matches nominate candidates, not deletion decisions. Check complete page boundaries, continuations and handwritten annotations before choosing a clearer copy; a sharper page may omit unique notes or a cropped choice.
 
 For a confirmed repeated assessment, reuse the canonical ID and preserve each source occurrence, variant wording, alternate key and source-to-canonical option mapping. Similar topics or materially different case facts/distractors are insufficient. Canonical wording shown for navigation must be labelled as a reference rendition, not a verbatim transcription of a blurred or partial photo.
+
+When an approved revision changes a canonical question, resolve affected previews by its stable ID and refresh the displayed stem and answer from current delivery. Verify any option-order mapping against the revised bank. If the old mapping no longer applies, retain it with the older bank as historical evidence.
 
 Honor approved canonical wording/answers when adding source copies. Retain collection membership/tags in the source mappings; account for importers that skip existing IDs instead of merging tags or updating rows. If a source-faithful export intentionally keeps repeated numbers, make the recommended unique import selection explicit without discarding the required original records.
 
@@ -124,6 +126,8 @@ When a selected key changes, show the current answer clearly. A retained origina
 Update authoring, actual exports, explanations, deferred/duplicate queues, decision records and current manifests together. Recompute counts from current membership; keep initial extraction counts as dated history. For added exercises, verify that existing import rows remain unchanged unless an additional edit was authorized. Refresh validation after the last content change and verify deterministic regeneration from the saved inputs.
 
 A reviewed collection may still contain inventoried, incomplete records. Report review completion, retained qualifications, pending decisions and importable coverage separately. Move a collection only within the authorized organization workflow; verify preservation, retain old-path aliases, and update current pointers without rewriting the meaning of past relocation/hash checks.
+
+Before closing a long edited edition, reconcile the per-ID read/decision/delivery states with aggregate counts. Record the approved learning-objective changes separately from retained answer positions; identical keys do not imply source-faithful exercises. Verify that current delivery can reconstruct the immutable pre-edit baseline and that the final export contains the approved bilingual explanations and source locators. A structural validator must not supply a clinical-completion verdict, and current manifests must not continue to advertise already-applied proposals as pending.
 
 ### An adaptable intermediate representation
 

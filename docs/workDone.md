@@ -1,5 +1,207 @@
 # Current Django source status
 
+## 2026-12-04 January 2024 delivery of 12 new study questions
+
+Delivered 12 four-choice Arabic study questions with teaching explanations and claim-specific citations. January now has 87 selected study rows and seven canonical duplicate references. Verified the existing 75 rows, all source record UUIDs, original recalls and answer annotations, CSV/JSON parity and deterministic regeneration. The active manifest contains 547 selected exam rows. Live import and Arabic rendering remain unverified. [Delivery and original snapshots](../import_data/extracted_and_reviewed/january_2024/review/remaining_12_study_delivery_2026-12-04.json).
+
+## 2026-12-04 January 2024 and Ibn Rushd approved delivery
+
+Applied all 18 approved Arabic stem, choice and explanation edits, including claim-specific citations. Regenerated the 105 study rows and verified that exactly 18 changed, with all UUIDs, answer positions and choice counts preserved. Updated both import hashes and refreshed Q73 and Q77 navigation while retaining the original choice mappings. The 12 January deferred records are byte-identical. Live import and Arabic rendering remain unverified. [January delivery](../import_data/extracted_and_reviewed/january_2024/review/all_questions_recheck_2026-12-04.json) · [Ibn Rushd delivery](../import_data/extracted_and_reviewed/ibn_rushd_exam/review/all_questions_recheck_2026-12-04.json).
+
+## 2026-12-04 January 2024 and Ibn Rushd full question review
+
+Reviewed 124 source records and all 105 delivered study rows against the current Arabic text, prior item-level evidence and targeted reference passages. Saved 13 January and five Ibn Rushd proposals ahead of the approved delivery above. Verified both CSV/JSON pairs, keys and UUIDs, four source files and the active manifest hashes. All seven January duplicate targets resolve. Two stored displays predate the current July revisions, and 12 incomplete January originals remain deferred. Delivery files were preserved. Live import and Arabic rendering remain unverified. [January review](../import_data/extracted_and_reviewed/january_2024/review/all_questions_recheck_2026-12-04.txt) · [Ibn Rushd review](../import_data/extracted_and_reviewed/ibn_rushd_exam/review/all_questions_recheck_2026-12-04.txt).
+
+## 2026-12-04 July 2024 delivery of all 52 incomplete recall topics
+
+Delivered 52 new four-choice Arabic study questions after checking the source recalls, Kaplan, Maudsley, DSM‑5‑TR, ICD‑11 and relevant guidelines, labels or primary evidence. Preserved the prior 25 study rows, all 77 UUIDs, the 29 source captions and the original source PDF. The original MCQ banks and official keys remain unavailable. Offline CSV/JSON generation is reproducible and both active import hashes match. No application import or browser verification. [52 study questions and evidence](../import_data/extracted_and_reviewed/july_2024/review/remaining_52_study_delivery_2026-12-04.txt).
+
+## 2026-12-04 July 2024 and fourth-year April 2015 approved refinements
+
+Applied all six July and ten April edits from the full question reviews. Q24 now asks for a diagnostic likelihood and Q34 explicitly states caffeine cessation. The July pharmacology and therapy items now cite the references for their exact claims. Verified reproducible CSV/JSON generation for all 120 study rows and preserved every UUID, answer position, unrelated row and July deferred record. Updated the two active import hashes. No application import or live verification. [July decisions](../import_data/extracted_and_reviewed/july_2024/review/all_questions_recheck_2026-12-04.txt) · [April decisions](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/review/all_questions_recheck_2026-12-04.txt).
+
+## 2026-12-04 July 2024 and fourth-year April 2015 full question review
+
+Reviewed all 77 July 2024 records against the three retained page images, including 29 supplied captions and the 25 delivered study questions. Reviewed all 95 current April 2015 study questions, including the 31 converted originals, against the saved source comparison and targeted references. Recorded six July and ten April wording, explanation or citation proposals. No answer-key replacements were proposed. Verified 120 CSV/JSON rows, stable identities, source and manifest hashes, and byte preservation of both collections' existing delivery artifacts. The proposals preceded the approved delivery above. No live import or runtime verification. [July review](../import_data/extracted_and_reviewed/july_2024/review/all_questions_recheck_2026-12-04.txt) · [April review](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/review/all_questions_recheck_2026-12-04.txt).
+
+## 2026-12-04 Full-bank follow-up for July 2015 and Printout
+
+Checked all 160 delivered questions against current authoring, prior clinical evidence and approved revisions. Reviewed the 40 Printout source variants and verified 242 July 2015 supplemental navigation links. Applied all four approved wording edits and refreshed the affected navigation entries. Exactly four of 160 study rows changed. All UUIDs, keys, choice counts and originals were preserved. The regenerated CSV/JSON files match the active manifest. No live import. [Approval and delivery checks](../import_data/review_runs/july2015_and_printout_full_review_applied_2026_12_04.json).
+
+## 2026-12-04 Printout delivery of 15 approved study questions
+
+Regenerated 60 Arabic study rows with all 15 approved questions based on incomplete recalls. Preserved the 45 existing rows, 40 canonical references, all original notes and stable UUIDs. CSV and JSON match, repeated generation is byte-stable, and the active manifest totals 483 exam rows. The deferred queue and editorial decisions are clear for this collection. Live import and Arabic rendering remain unverified. [Delivery and evidence](../import_data/extracted_and_reviewed/print_out_pdf_group/review/deferred_study_delivery_2026_12_04.json).
+
+## 2026-12-04 Printout deferred study drafts
+
+Prepared 15 Arabic single-answer study drafts with four choices each, explanations, cited passages and explicit distinctions from the incomplete source recalls. Q68 and Q69 use verified alternative historical tasks. Verified the draft questions, existing 45 import rows, and all 15 deferred originals by stable ID and protected file hashes. [Study questions](../import_data/extracted_and_reviewed/print_out_pdf_group/README.md#approved-study-questions-for-the-15-incomplete-entries).
+
+## 2026-12-04 Printout reference recheck
+
+Rechecked all 45 selected study rows and all 43 previous approvals against relevant passages. Compared all 40 canonical links and refreshed eight stale navigation displays. Reinspected the retained page images for all 15 incomplete originals, which remain deferred. Applied the four approved Arabic revisions to Q80/Q86/Q91/Q94. Offline regeneration confirmed that only those four of 45 import rows changed. All UUIDs, answer positions, originals, duplicate references and deferred items were preserved. Live import and rendering remain unverified. [Findings and delivery checks](../import_data/extracted_and_reviewed/print_out_pdf_group/README.md#2026-12-04-reference-recheck).
+
+## 2026-12-04 July 2015 reference recheck
+
+Reviewed all 100 selected Arabic questions and all 62 earlier approvals against relevant passages, including the six saved reference books, APA, RANZCP, PubMed and StatPearls. Saved 18 exact Arabic proposals, nine addressing grading ambiguity. Both CSV/JSON pairs, prior approval fields and all 100 UUIDs checked against authoring. Verified the retained two exam PDFs and six reference PDF hashes. Applied all 18 approved revisions. Exact regeneration preserved the 100 UUIDs, answer positions and choice counts. Only the 18 approved import rows changed, and affected duplicate navigation was refreshed. Live import and rendering remain unverified. [Findings and approval record](../import_data/extracted_and_reviewed/psychiatry_july2015_ar/README.md#2026-12-04-reference-recheck).
+
+## 2026-12-04 fourth-year April 2015 delivery of the final seven items
+
+Applied all seven approved Arabic study versions with complete choices, keys and cited explanations. The 95 CSV and JSON rows match. Verified exact preservation of the prior 88 rows, all 95 UUIDs and the source evidence, with reproducible offline export. All available units have study versions. Q92–96 lack source pages, and the provisional Q97 fragment is retained. The active import selection totals 468 rows. Live import and Arabic rendering remain unverified. [Final seven-item review and dispositions](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/review/remaining_seven_review_2026-12-04.txt).
+
+## 2026-12-04 fourth-year April 2015 review of the final seven originals
+
+Rechecked the seven deferred originals and saved independent study proposals with Arabic explanations and claim-specific citations. Verified Falret’s attribution against his digitized memoir and bounded the legal items to named court decisions. Q91 and provisional Q97 use self-contained replacements because the respective options and stem are absent. This review preceded the approved 95-row delivery above. [Seven-item review and proposals](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/review/remaining_seven_review_2026-12-04.txt).
+
+## 2026-12-04 fourth-year April 2015 delivery of deferred-item rewrites
+
+Applied all 24 approved study versions with complete choices, keys and cited Arabic explanations. The regenerated collection has 88 CSV/JSON rows. The prior 64 rows, all 95 UUIDs and the seven remaining deferred records were verified against the baseline. The active import manifest totals 461 rows and carries the current hashes. Historical photographs, original snapshots and annotations remain traceable. Live import and Arabic rendering remain unverified. [Deferred-item evidence and decisions](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/review/deferred_followup_2026-12-04.txt).
+
+## 2026-12-04 fourth-year April 2015 deferred-original review
+
+Reviewed all 31 deferred originals and visually reinspected their 17 associated photographs. Documented recovered source wording, the remaining source gaps and 24 draft Arabic study versions with complete choices, keys and cited explanations. Seven remain deferred without a proposal. Checked 31-item coverage, source hashes and preservation of the 64-row import artifacts. This review preceded the approved delivery above. [Deferred-item review](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/review/deferred_followup_2026-12-04.txt).
+
+## 2026-12-04 fourth-year April 2015 approved delivery
+
+Applied Q3, Q4, Q5, Q28, Q34, Q46, Q60, Q71 and Q98 with cited Arabic explanations. Offline regeneration is reproducible and CSV/JSON equality passed for all 64 rows. Verified the exact allowed changes and preserved all 95 UUIDs, answer positions, original records, decision history and 31 deferred originals. The current import manifest carries the regenerated hashes. Live import and rendering remain unverified. [Decision and delivery context](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/review/reference_recheck_2026-12-04.txt).
+
+## 2026-12-04 fourth-year April 2015 reference recheck
+
+Reviewed all 95 available records, comprising 64 study rows and 31 deferred originals. Recorded new source observations or targeted evidence for 52 and reinspected seven original photographs for specific issues. The Arabic report documents claim-specific checks with Kaplan 11, Maudsley 15, PubMed, StatPearls, APA and RANZCP, including the scope of reused evidence. It flags overlapping answers in Q60 and proposes wording with D retained. Q28 remains conditional given mixed evidence. Q50, Q55 and Q56 retain separate reasons for deferral. Checked report coverage and protected file hashes. This initial review preceded the approved delivery recorded above. No application, database, build or suite work. [Review report](../import_data/extracted_and_reviewed/psychiatry_april2015_fourth_year_ar/review/reference_recheck_2026-12-04.txt).
+
+## 2026-12-03 July 2019 reference pass completed
+
+Assessed all 100 source entries and delivered cited Arabic explanations and approved edited versions for 98 selected questions. Applied all six final approval groups (22 questions), 18 explanation-only updates and, after the user explicitly reopened them, the exact approved Q84/B and Q87/E repairs. Q84 now identifies ectopic egg granulomas; Q87 distinguishes a transient aura from a fixed interictal deficit. Earlier source text/keys and retain-with-warning decisions remain in snapshots. No July 2019 decisions remain.
+
+Both offline exporters and final exact checks passed: original source fields, UUIDs, answer positions, tags and bank lengths preserved across the whole pass; shared reflex bank and duplicate suppression verified. Only Q84/Q87 changed at the last step; 31 protected baseline files from the other collections remain unchanged. Actual local-text/abstract/indexed access, source disagreements and bounded reuse are recorded; no blanket source agreement, clinical certification, live import, suite, build, migration or version verification is implied. [Final preservation report](../import_data/review_runs/exams_2026_12_03/july2019_final_validation.json) · [Reopened repairs](../import_data/review_runs/exams_2026_12_03/july2019_q84_q87_reopened_proposals.json).
+
+## 2026-12-03 reference library organization
+
+- Organized six books into individual folders,each with PDF,text,index and metadata. Saved five new complete embedded-text extracts with5448physical-page boundaries and retained Oxford's earlier14-page excerpt;existing Kaplan extraction/sectioning reused. Verified hashes and exact page-index reconstruction;98files preserved during relocation,with14relative compatibility aliases. Updated the catalog and Kaplan sectioner path;regeneration preserved all16525Kaplan pages and matched the retained hashes. Verified all navigation links and35unchanged exam baseline files. Captured a437-row pre-pass exam snapshot and scope/exclusions;no exam payload changed. Extraction is not full-book clinical review;seven-exam recheck remains active. No suites/builds/database work.
+
+## 2026-12-03 reusable book-review instructions
+
+- Enhanced the3installed extraction,source-discrepancy and specialist-translation skills and synchronized repository packages/standalone guides. Added guidance for within-edition disagreements,changed learning objectives,conditional facts,per-ID/aggregate coverage reconciliation and separation of artifact checks from clinical completion. Added import_data/AGENTS.md as one scoped entry point linked from documentation;no per-exam duplicate instructions. All6installed/repository skill frontmatter checks passed;changed-file links and mirrored reference equality checked. No application content,builds or suites changed/run.
+
+## 2026-12-03 PreTest500-question approved pass complete
+
+- Applied all24 final batch37 approvals with bilingual explanations/short sources. Chapter12 covers54 units(51new/3prior approvals reused);all500 questions now have approved delivered revisions and no decisions remain. All500 offline artifact/preservation checks passed;exact comparison found only24approved rows changed, with keys/answer positions/bank sizes/UUIDs/shared cases retained and onlyQ468/E choice replaced.29protected files are unchanged and13original chapter hashes reconstruct. The preservation report now explicitly states that an artifact check does not certify clinical accuracy, replacing its obsolete hardcoded incomplete-review status. Source/edition/access disagreements remain documented;no claim of universal agreement or medical certification. No application import,RTL/browser,suite/build or runtime verification.
+
+## 2026-12-03 PreTest final24 Chapter12 proposals
+
+- Saved24 bilingual batch37 proposals with short sources and access limits:14explanation-only repairs/10focused tasks,onlyE468choice revised. Source histories,keys,answer positions and bank sizes retained. Directly inspected Kaplan physical PDF10774 resting-tremor wording against PubMed postural/action descriptions and retained the image;no agreement invented. All500source units read,476approved revisions delivered;24decisions remain. No further delivery changes.
+
+## 2026-12-03 PreTest Chapter12 batch36 approved
+
+- Applied27 user-approved bilingual revisions with short sources. All500 offline artifact/preservation checks passed,476revised/24unchanged;exact comparison found only27approved rows changed, with keys/UUIDs/bank sizes/shared cases retained. Prior438/449/480 bilingual explanations inspected for bounded reuse. Remaining24 units are in evidence/proposal preparation;no application/database/suite/build/runtime verification.
+
+## 2026-12-03 PreTest Chapter12 authorized continuation
+
+- Read remaining51 English source units and Arabic prompts/banks from retained extraction;500 source units now read, separate from independent evidence completion. Saved27 concrete bilingual batch36 proposals, with sources/access limits;no new delivery changes. Visually inspected Kaplan physical PDF9973 and retained its mixed ANC/older WBC wording as evidence.449 approved revisions remain applied;decisions and remaining24 drafts are open.
+
+## 2026-12-03 requested PreTest Chapters13and1–3complete
+
+- Applied all26final batch35approvals,completing82Chapter3units(52new/30prior approvals reused). Bilingual explanations and short sources delivered;approved anatomy/EEG teaching versions explicitly distinguished from originals. All500offline artifact/preservation checks passed,449revised/51unchanged;exact comparison found only26approved rows changed with keys/bank sizes/UUIDs/cases retained and onlyapprovedDlabels replaced. Requested Chapters13and1–3are complete with recorded access/evidence limits and no pending decisions. Chapter12was not requested;51units remain for future whole-book review beyond3earlier selected revisions. No app/database/suite/build/runtime verification.
+
+## 2026-12-03 PreTest final Chapter3 proposals and reuse checks
+
+- Saved26bilingual batch35proposals149–174with concrete tasks/explanations/short sources and actual access limits;decisions pending. Inspected30prior approved bilingual explanations with retained evidence limits. CorrectedQ112English page locator andQ139Arabic well-tolerated typo;all500offline artifact/preservation checks passed,423revised/77unchanged. Exact cleanup comparison found onlythose2explanation fields changed;clinical bodies/keys/banks/UUIDs/cases retained. No unapproved batch35delivery or application/database/suite/build/runtime work.
+
+## 2026-12-03 PreTest Chapter3 batch34 delivered
+
+- Applied all26batch34approvals with bilingual explanations/short sources. All500offline artifact/preservation checks passed,423revised/77unchanged; only26approved rows changed,with keys/banks/UUIDs/cases retained. Chapter3remaining149–174and30prior approvals still require closure; no application/database/suite/build/runtime verification.
+
+## 2026-12-03 PreTest Chapter3 batch34 proposals
+
+- Read26remaining units94–140:full English source/unique guides and Arabic prompts/banks. Saved26bilingual proposals with short sources/access limits in batch34:21explanation-only and5focused tasks101/120/122/128/140;decisions pending. No new delivery changes. Remaining26new units149–174plus30prior approvals still require closure.397delivered revisions unchanged.
+
+## 2026-12-03 PreTest Chapter2 approved pass
+
+- Applied all18batch33approvals with bilingual explanations/short sources; reused8earlier approved versions with retained evidence limits and bilingual explanation/preservation inspection. All500offline artifact/preservation checks passed,397revised/103unchanged; only18approved rows changed,with keys/banks/UUIDs/cases retained. Chapter3remains requested and open; no application/database/suite/build/runtime verification.
+
+## 2026-12-03 PreTest Chapter3 evidence continuation
+
+- While Chapter2decisions are pending,read8remaining Chapter3source units94/98–104 and Arabic prompts/banks. Saved claim-specific findings and actual Kaplan/StatPearls/PubMed access limits in clinical_chapter3_first8_evidence.json;no new delivery changes. Chapter3still needs finalized evidence/proposals and prior-approval closure.
+
+## 2026-12-03 PreTest Chapter2 proposals
+
+- Read remaining18English source units/Arabic prompts and banks; inspected8prior approved English explanations. Saved18bilingual proposals in batch33 with short sources/access limits, including Mahler refueling overlap and historical-model qualifications; decisions pending. No new Chapter2delivery changes. Global379approved revisions remain; Chapter3independent evidence work can continue.
+
+## 2026-12-03 PreTest Chapter1 approved pass
+
+- Applied all23batch32approvals with bilingual explanations/short sources; reused43earlier approved versions with retained evidence limits and preservation inspection. All500offline artifact/preservation checks passed,379revised/121unchanged; only23approved rows changed, with keys/banks/UUIDs/cases and quotations preserved. Chapters2–3remain requested and open; no application/database/suite/build/runtime verification.
+
+## 2026-12-03 PreTest Chapter13completed
+
+- Applied all14approved batch31revisions, completing15Chapter13units with prior Q487reused. Bilingual explanations and short sources include jurisdiction/history limits. All500offline artifact/preservation checks passed,356revised/144unchanged; exact before/after comparison found only14approved rows changed, with keys/UUIDs/cases retained. Chapters1–3remain authorized and active; Chapter12not requested. No app/database/suite/build/runtime verification.
+
+## 2026-12-03 requested Chapter13and early-chapter continuation
+
+- Read all15Chapter13source units and Arabic prompts/options; retained prior Q487approval and saved14concrete bilingual proposals with legal/ethical/jurisdiction limits in batch31. No delivery changes.449source units read overall. Reopened requested Chapters1–3; queue distinguishes93not-yet-revised units from81existing approvals needing bounded closure. Chapter12not requested.
+
+## 2026-12-03 PreTest Chapter11 completed
+
+- Applied11approved new batch30revisions and2citation-only updates, completing30Chapter11units with paired explanations/short sources (26new/4prior approvals reused). All500offline artifact/preservation checks passed,342revised/158unchanged. Exact comparison found only13approved rows changed; choices, answer positions, UUIDs and shared cases preserved; citation-only rationale bodies unchanged.29protected files unchanged and13original chapter hashes reconstruct.435source units read overall; whole-book clinical review incomplete. Stop beforeChapter12/Q432; no app/database/suite/build/runtime verification.
+
+## 2026-12-03 PreTest Chapter11 batch29 and remaining proposals
+
+- Applied15approved Q402–416 revisions with bilingual explanations/short sources; all500offline artifact/preservation checks passed,331revised/169unchanged. Exact comparison found only15approved rows changed; protected cases/UUIDs/answer positions retained. All30Chapter11source units read,435overall. Saved batch30:11new revisions and2reference-only updates; decisions pending. Visually confirmed flumazenil half-life wording in Kaplan10564/PreTest244 against label and retained images/access limits. No Chapter12/app/database/suite/build work.
+
+## 2026-12-03 PreTest Chapter10 completed
+
+- Applied all17 approved batch28/Q385–401 revisions, completing34Chapter10 units with bilingual explanations/short sources. Retained originals, keys, choices, UUIDs and shared cases. Exported500rows; artifact/preservation checks passed,316revised/184unchanged. Exact before/after comparison found only17approved rows changed;29protected files unchanged and13original chapter hashes reconstruct.409source units read overall; whole-book clinical review incomplete. Stop beforeChapter11/Q402; no live import/suite/build/runtime verification.
+
+## 2026-12-03 PreTest Chapter10 batch27 delivered
+
+- Applied all17 approved Q368–384 revisions with paired explanations/short sources; retained originals, keys, UUIDs and cases. Exported500rows; artifact and preservation checks passed,299revised/201unchanged. Exact before/after comparison found only the17 approved rows changed;29protected files unchanged and13original chapter hashes reconstruct. Q385–401 remains; no live import/suite/build/runtime verification.
+
+## 2026-12-03 PreTest Chapter10 review started
+
+- Read all34 original Chapter10 units and Arabic question/banks. Saved17 concrete bilingual proposals with short sources/access limits in batch27; decisions pending. Logged remaining17 source findings;409source units read overall,282delivered revisions unchanged. No export/database/app/test/build work this step. Stop beforeChapter11/Q402.
+
+## 2026-12-03 PreTest clinical review continuation
+
+- Completed Chapter9/Q345–367:20 batch26 approvals applied with paired explanations/short sources,3earlier364–366 revisions reused;282revised rows overall. Inspected delivered definitions, retained histories/keys, conditional363 and treatment-classification367, preserving NICE/NIMH source differences. [Per-question Chapter9 checkpoint](../import_data/extracted_and_reviewed/pretest_psychiatry14_ar/review/clinical_chapter9_checkpoint.json) includes actual source/access limits and source-page checks. All500 offline content/CSV–JSON/UUID/case/preservation checks passed:218unchanged rows,13baseline chapter hashes reconstruct,29protected files unchanged.375distinct complete source units read overall. No pending decisions; stopped beforeChapter10/Q368. Whole-book/earlier review remains open; no application import/runtime checks, suites/builds or migrations.
+
+- Completed requested Chapters7–8/Q277–344: all68 approved paired explanations/short sources delivered through batches23–25;262 revised rows overall. Applied final28 decisions, including322/D≈33% for the named IGEDEPP cohort and324/C=3months for the named post-stroke review; original versions retained. Visually verified and saved Kaplan PDF5402/5424/5425 table images and recorded disagreements/access limits. [Chapter7 checkpoint](../import_data/extracted_and_reviewed/pretest_psychiatry14_ar/review/clinical_chapter7_checkpoint.json) / [Chapter8 checkpoint](../import_data/extracted_and_reviewed/pretest_psychiatry14_ar/review/clinical_chapter8_checkpoint.json) document every unit. All500 offline content/CSV–JSON/UUID/case/preservation checks pass:238 unchanged rows,13 baseline chapter hashes reconstruct,29 protected files unchanged. No pending decisions; stopped beforeChapter9/Q345. Whole-book/earlier review remains open; no application import/runtime checks, suites/builds or migrations.
+
+- Applied all16 batch22 decisions, completing the approved Chapter6/Q240–276 question-level pass:37paired explanations/short sources,194revised rows overall. All500 offline content/mapping/CSV–JSON/preservation checks passed:306unchanged rows,13baseline chapter hashes reconstruct,29protected files unchanged. Inspected new definitions, conditional tasks,262/E buspirone,266/A taper plan and retained mappings. Saved [per-question Chapter6 checkpoint](../import_data/extracted_and_reviewed/pretest_psychiatry14_ar/review/clinical_chapter6_checkpoint.json). Stopped before Chapter7/Q277; full-book review/earlier findings remain open. No app import, suites/builds or migrations.
+
+- Read all16remaining Chapter6 units261–276 at user request for a larger batch;287source units read overall. Saved six concrete proposal groups covering all16, with references/access scopes and original-retention plans. Delivery remains178approved revisions pending decisions; chapter not yet certified complete. No app import, suites/builds or migrations.
+
+- Applied seven batch21 revisions252–257/260 with bilingual explanations/short sources;178revised rows overall. Belief-theme matching and conditional257 wording, reference-specific260 prevalence and retained keys inspected. All500 offline content/mapping/CSV–JSON/preservation checks passed:322unchanged rows,13baseline chapter hashes reconstruct,29protected files unchanged.240–260 approved pass complete; Chapter6 remaining261–276 and full-book review remain open. No app import, suites/builds or migrations.
+
+## 2026-12-02 PreTest clinical review continuation
+
+- Applied three batch20 revisions251/A,258/B,259/D with bilingual explanations/short sources;171revised rows overall. All500 offline content/mapping/CSV–JSON/preservation checks passed:329unchanged rows,13baseline chapter hashes reconstruct,29protected files unchanged. Inspected delivered prompts/formulation and retained keys; originals archived. Chapter6 incomplete; no app imports, suites/builds or migrations.
+
+- Read251–260 complete source units (eight new,271overall). Saved three concrete batch20 proposals and matching-bank/prevalence followup findings. Delivery unchanged pending decisions; Chapter6 incomplete. No app import, suites/builds or migrations.
+
+- Applied eight batch19 revisions241/242/243/246–250, now168revised rows. Bilingual explanations and short sources delivered; original cases/options/keys preserved within approved definition/conditional edits. All500 offline content/mapping/CSV–JSON/preservation checks passed:332unchanged rows,13baseline chapter hashes reconstruct,29protected files unchanged. Inspected243/247 prompts.240–250 approved pass complete; Chapter6/full-book review remains open. No app import, suites/builds or migrations.
+
+- Applied three approved batch18 revisions240/C,244/A,245/E with bilingual explanations/short sources;160revised rows overall. All500 offline content/mapping/CSV–JSON/preservation checks passed:340unchanged rows,13baseline chapter hashes reconstruct,29protected source/authoring/case files unchanged. Inspected delivered conditional prompts and shared links; original cases/keys retained. Chapter6 remains incomplete; no app imports, suites/builds or migrations.
+
+- Started Chapter6 on explicit continuation; read complete English units240–250, now263overall. Saved three concrete treatment proposals and preliminary followup findings. No delivery edits pending decisions;157 approved revisions retained. No full-chapter completion, app imports, suites/builds or migrations.
+
+- Applied all13 batch17 revisions, completing the approved Chapter5/Q192–239 question-level pass:48paired explanations/short sources, now157 revised rows overall. All500 offline artifact/mapping/CSV–JSON/preservation checks passed:343unchanged rows,13baseline chapter hashes reconstruct,29protected source/authoring/case files unchanged. Inspected all nine bank positions and B/D/I/H/G mappings in231–235, conditional236 and unchanged prior237. Saved [per-question Chapter5 evidence/access checkpoint](../import_data/extracted_and_reviewed/pretest_psychiatry14_ar/review/clinical_chapter5_checkpoint.json). Stopped before Chapter6/Q240. Full-book review/earlier chapter findings remain open; no application import, suites/builds or migrations.
+
+- Applied all nine batch16 revisions (Q217–225) with bilingual explanations/short sources, now144 revised rows. All500 offline artifact/mapping/CSV–JSON and preservation checks passed:356 unchanged rows,13baseline chapter hashes reconstruct,29protected source/authoring/case files unchanged. Inspected delivered prompts, source titles, keys and Q219/220 shared-case links. Saved final13 Chapter5 proposals in batch17, awaiting decisions. No Chapter6, app imports, suites/builds or migrations.
+
+- Saved five concrete batch16 proposals for217–225 after retained-Kaplan and indexed clinical-source rechecks; no delivery changes pending decisions. Recorded laboratory-bank evidence/limits for231–235 and inheritance/CTE context for236/238. Actual access scopes saved; neither source reading nor these proposals certify Chapter5.
+
+- Applied all nine batch15 revisions (Q206/209–216), now135 revised rows, with bilingual explanations and short sources. All500 offline artifact/mapping/CSV–JSON and preservation checks passed:365 rows unchanged,13original chapter hashes reconstruct,29protected source/authoring/case files unchanged. Inspected delivered prompts, conditional wording, keys and shared-case links; originals retained. Chapter5/full-book review remains incomplete; no Chapter6, app imports, suites/builds or migrations.
+
+- Saved six concrete batch15 proposals covering nine questions206/209–216; awaiting user decisions, with delivery unchanged at126 approved revisions. Recorded additional indexed/Kaplan evidence for217–225, including CBT limitations and mild-NCD versus Alzheimer-dementia prescribing distinction. These findings are not approved edits or chapter completion.
+
+- Applied all13 batch14 revisions (Q192–204) with paired explanations and short sources, now126 revised rows. All500 offline content/mapping/CSV–JSON and preservation checks pass;374 rows unchanged, all13 baseline chapter hashes reconstruct,29protected source/authoring/case files remain unchanged. Current output wording, Q197 terminology and Q202 caudate correction inspected. Original patient facts/keys/IDs/cases retained within the approved edits; prior205/207/208/237 revisions reused. Chapter5 and full-book clinical review remain incomplete; no Chapter6, app imports, suites/builds or migrations.
+
+- Started Chapter5/Q192–239, reading all48 complete original English units; cumulative source reading252 distinct units. Saved seven concrete proposals covering192–204, presented in five decision groups, and independent followup findings for205–239. Reused earlier205/207/208/237 approvals; no new delivery changes while decisions are pending. Existing113 revised rows and prior offline checks retained. No Chapter6, app import, suites/builds or new Kaplan extraction.
+
+- Applied all ten batch13 decisions, completing the approved Chapter4 editorial pass (Q175–191,17paired explanations with short sources). Total113 revised rows; all500 offline artifact/preservation checks pass, with387 unchanged rows, all13 baseline chapter hashes reconstructable and29protected source/authoring/case files unchanged. Q179 pica terminology corrected; Q186 source vignette retained separately. Saved [per-question Chapter4 evidence/access checkpoint](../import_data/extracted_and_reviewed/pretest_psychiatry14_ar/review/clinical_chapter4_checkpoint.json). Stopped before Chapter5/Q192; earlier chapter findings/full-book clinical review remain incomplete. No application import, suites/builds or migrations.
+
+- Started Chapter4/Q175–191 on explicit request. Read all17 complete English source units, bringing this pass to209; this does not certify complete independent bilingual review. Applied seven approved batch12 revisions with bilingual explanations/short sources, now103 revised rows. All500 offline artifact/preservation checks pass, including original13chapter hash restoration,29protected files and25shared cases. Saved five further proposals covering the chapter’s other ten IDs. No Chapter5, application import, suites/builds or migrations.
+
+- Applied all five approved proposals covering Q141–148, with bilingual explanations and short Kaplan page/website/PMID sources. Total96 revised rows; all500 offline content/mapping/CSV–JSON and preservation checks pass. All13 original chapter hashes reconstruct,29 protected source/authoring/case files are unchanged, and stable UUIDs/keys/25shared cases remain preserved. PP1 mouse-study limits and aphasia/Korsakoff network distinctions reach delivery. Q149–152 evidence follow-up is saved; independent clinical review remains incomplete. Chapter4/Q175 not started. No application import or suites/builds.
+
 ## 2026-11-28 PreTest 14 clinical review checkpoint
 
 All 500 delivery records passed offline coverage, mapping, case, bilingual-field/limit and CSV/JSON checks. 88 approved bilingual clinical revisions reach exports (including Q49 shared-explanation propagation), with short current references and source originals retained. [Progress and limits](../import_data/extracted_and_reviewed/pretest_psychiatry14_ar/review/clinical_progress.json): 192 complete English source units have been read in this pass; that is distinct from completed independent clinical verification. Full-book clinical review remains in progress. Reconstructing the original fields restores all 13 baseline chapter JSON hashes; source, Arabic authoring and case files remain unchanged. No application/database writes, suites/builds or migrations.

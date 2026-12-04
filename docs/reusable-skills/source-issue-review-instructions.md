@@ -38,7 +38,7 @@ Keep independent clinical verification distinct from checking what the book prin
 
 Match evidence to the exact instrument, edition, diagnostic definition and task named in the question. A broader examination, modified scale, or prevalence of symptoms is not interchangeable with the specified test or diagnosed disorder. Separate confirming a test's contents from evidence about which findings emerge early; do not infer a universal ranking from unrelated study populations.
 
-Put every substantive correction or qualification in the affected question's explanation in each delivered language, with a concise reference. A separate review ledger alone is insufficient. Explain whether the finding is a confirmed error, conditional answer, unsupported generalization or unresolved ambiguity. Do not turn an exception-dependent answer into a categorically wrong one. Read the evidence-record guidance for access limits and population/jurisdiction applicability.
+Put every substantive correction or qualification in the affected question's explanation in each delivered language, with a concise reference. A separate review ledger alone is insufficient. Explain whether the finding is a confirmed error, conditional answer, unsupported generalization or unresolved ambiguity. Do not turn an exception-dependent answer into a categorically wrong one. Read the evidence-record guidance for access limits and population/jurisdiction applicability. When a reference mixes conflicting or superseded recommendations, follow its internal-disagreement guidance rather than claiming uniform corroboration.
 
 ## Verify closure
 
@@ -114,7 +114,21 @@ PubMed indexes articles; it is not itself a primary clinical finding. Identify t
 
 When the user requests several reference families, record per-item support, contradiction, context only, or no applicable support identified. A citation count is not a count of facts verified, and a topical paper cannot certify every distractor. Do not force unrelated citations onto a question to claim all sources agree. Historical models may be described accurately without being experimentally validated; case reports support possibility without establishing incidence or comparative safety.
 
+On a follow-up pass, mark each cited passage as checked in the current pass or carried forward. For carried-forward evidence, link to the earlier record and preserve its access and applicability limits. Report question coverage and current-pass source checks separately.
+
 For a cited study edition, end each explanation with the relevant textbook edition and explicitly labeled PDF or printed pages, or the website/chapter/article title and direct link (PMID when useful). Preserve the source-specific limits in the explanation when they affect grading. Keep internal file paths, approval bookkeeping and access logs in sidecars. Refresh coverage from the references actually mapped to each item, distinguishing direct support from contextual/descriptive pointers.
+
+### Internal disagreements and edited learning objectives
+
+A recent edition can retain older advice beside revised criteria, and two chapters can disagree. Locate both passages; inspect the page image when the discrepancy could be a recognition error. Record the competing claims, physical pages and the evidence chosen for the precise question. A correct quotation establishes what that passage says, not agreement across the textbook or priority over applicable product labeling/guidance.
+
+Preserving a key or answer position does not preserve the learning objective. If a repair changes a diagnosis/prescribing exercise into a definition, mechanism or study-specific question, identify that change in the proposal and explain why it is needed. Prefer a supported repair that retains the intended skill when feasible; do not contort the question merely to keep its original key. Retain the original case separately if replaced. Conditional wording must not become an assertion that the missing fact was observed.
+
+### Resuming and closing a long review
+
+Reconcile aggregate coverage with per-question flags and chapter membership before reporting completion. Reading a truncated tool result does not count as reading its omitted units. Track original units read, evidence assessed, decisions pending and approved revisions delivered separately; a saved proposal is not an applied change. Reuse earlier approvals with a bounded inspection of their delivered wording and evidence limits instead of reopening settled decisions without new evidence.
+
+Artifact validators report structural/preservation findings, not an editorial or clinical completion verdict. Keep completion status in the review ledger; avoid a hardcoded clinical-completion boolean in a validator. After the last approved change, check actual exports against the preceding delivery and allowed fields, including bilingual explanations/short sources, complete choice banks, keys and shared-case identities. Update current checkpoints and summaries together without rewriting historical logs. Retain durable evidence and decision records in the collection; a temporary script or report alone is not the handoff.
 
 ### What closes an issue
 

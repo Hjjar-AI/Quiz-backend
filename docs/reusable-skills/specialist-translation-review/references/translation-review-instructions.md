@@ -73,6 +73,8 @@ Keep “not a usual diagnostic feature” distinct from “cannot coexist”, �
 
 When an edited exercise changes its bank or key, make the current answer unambiguous. Retain the original key as separately labeled provenance, not an unexplained answer prefix. A new true/false version of a recall is an edited exercise, not recovered source text. Once the user's decision settles an item, remove obsolete pending/hold language from the teaching explanation while preserving the source and decision history separately.
 
+Keep the learner-facing task direct. Put evidence limitations and distinctions such as off-label use, historical scope or lack of universal treatment superiority in the explanation unless the limitation itself defines the task. Approval history, access failures and internal file paths belong in provenance. Check newly authored prompts for accidental repetition of the retained history or leakage of editorial caveats into the question.
+
 ## 6. Save corrections so they survive regeneration
 
 Use stable record IDs and the project's existing content pipeline. Reuse working per-record overrides rather than inventing another translation engine.
