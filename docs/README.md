@@ -21,3 +21,11 @@ Start with [current status](workDone.md), [remaining work](workPlan.md), and [ag
 | Reusable book workflows | [Data extraction instructions](reusable-skills/data-extraction-instructions.md) · [Translation review instructions](reusable-skills/translation-review-instructions.md) · [Source issue review instructions](reusable-skills/source-issue-review-instructions.md) |
 
 Guides/contracts are maintained by function; archived reviews are dated evidence, not the current queue. Links are document-relative; commands/source paths use repository root unless stated otherwise. Record actual runtime results with revision/environment; source completion is separate.
+
+## Shared references on this workstation
+
+The shared guide root is `/mnt/Common/General Pograming and IDE Related Guides`. Paths below start there.
+
+- Coordinated schema and API rollout at `Operations/client-server-rollout.md`.
+- Durable writes at `Verification and Recovery/durable-writes-and-offline-recovery.md`.
+- Assessment extraction, source review and translation at `Clinical Study/README.md`.
