@@ -1,5 +1,9 @@
 # Current Django source status
 
+## 2026-12-05 Android and Vue contract follow-up
+
+Blueprint-specific counts and ordinary quiz starts require both blueprint grants. A verified existing session for an inactive account returns typed 401 after server sign-out, and raised nested validation errors retain readable child paths in the standard envelope. Production Python AST and Android-to-Django source route/method checks passed. Matching deployment, authorized suites and runtime/database verification remain pending. [Learning contract](contracts/learningConsistency.md#selection-activity-and-concepts) · [Recovery contract](contracts/writeRecovery.md)
+
 ## 2026-12-04 January 2024 delivery of 12 new study questions
 
 Delivered 12 four-choice Arabic study questions with teaching explanations and claim-specific citations. January now has 87 selected study rows and seven canonical duplicate references. Verified the existing 75 rows, all source record UUIDs, original recalls and answer annotations, CSV/JSON parity and deterministic regeneration. The active manifest contains 547 selected exam rows. Live import and Arabic rendering remain unverified. [Delivery and original snapshots](../import_data/extracted_and_reviewed/january_2024/review/remaining_12_study_delivery_2026-12-04.json).

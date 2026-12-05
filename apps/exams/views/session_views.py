@@ -123,7 +123,7 @@ class StartSessionView(APIView):
             )
 
         if blueprint_id is not None:
-            if not request.user.has_capability('tests.use_blueprint'):
+            if not request.user.has_all_capabilities('tests.use_blueprint', 'admin.blueprints'):
                 return api_error('غير مصرح لك باستخدام نماذج الامتحان', 403, reason='BLUEPRINT_FORBIDDEN')
             try:
                 blueprint = Blueprint.objects.get(id=int(blueprint_id), is_active=True)

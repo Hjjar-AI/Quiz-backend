@@ -6,6 +6,8 @@ Current source contracts 2026-10-10. [Learning](learningConsistency.md) · [Sche
 
 Backend capabilities and locked current ownership are authoritative. A visible item is not authorization to mutate it. Preserve drafts/readable data and confirmed success on later read/storage failure. Unknown writes require current-state/receipt reconciliation and explicit decisions; never automatically replay ordinary/admin writes. Account/session generations reject late callbacks; master flows additionally scope responses to exam/session/store/progress ownership.
 
+For an existing, verifiable Django login session whose owner has been disabled, the API clears the session and returns 401 `ACCOUNT_INACTIVE`. Android locks the server profile's encrypted downloads until a matching sign-in. Ordinary session expiry still permits local-only practice. Raised serializer validation errors keep the existing envelope and return readable messages under the top-level fields, with index and child-field context for nested entries.
+
 ## Receipts and bookmarks
 
 | Operation | Contract |

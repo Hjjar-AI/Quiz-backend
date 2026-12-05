@@ -1,6 +1,6 @@
 # backend/apps/core/exceptions.py
 
-from rest_framework.exceptions import NotAuthenticated, APIException
+from rest_framework.exceptions import NotAuthenticated, APIException, ValidationError
 from rest_framework.views import exception_handler
 from .api_errors import error_details
 from .authentication import CsrfFailed
@@ -10,6 +10,21 @@ class RevisionConflict(APIException):
     status_code = 409
     default_detail = 'تغيرت البيانات. حدّث النسخة وقارن تعديلاتك قبل الحفظ.'
     default_code = 'revision_conflict'
+
+
+def _validation_messages(errors, path=''):
+    if isinstance(errors, dict):
+        for field, value in errors.items():
+            field_path = f'{path}.{field}' if path else field
+            yield from _validation_messages(value, field_path)
+    elif isinstance(errors, (list, tuple)):
+        for index, value in enumerate(errors):
+            item_path = f'{path}[{index + 1}]' if isinstance(value, (dict, list, tuple)) else path
+            yield from _validation_messages(value, item_path)
+    elif errors is not None:
+        message = str(errors).strip()
+        if message:
+            yield f'{path}: {message}' if path else message
 
 
 def custom_exception_handler(exc, context):
@@ -50,7 +65,24 @@ def custom_exception_handler(exc, context):
         # status line. The previous version read it before any
         # modification, which is the same value in every case except
         # the new upgrade path.
-        if isinstance(response.data, dict):
+        if isinstance(exc, ValidationError):
+            fields = response.data if isinstance(response.data, dict) else {'non_field_errors': response.data}
+            details = {}
+            for field, errors in fields.items():
+                messages = list(dict.fromkeys(_validation_messages(errors)))
+                if messages:
+                    details[field] = '; '.join(messages)
+            # A field named reason is still user validation, even if its message is uppercase.
+            if 'reason' in details:
+                details['non_field_errors'] = '; '.join(filter(None, (
+                    details.get('non_field_errors'), details.pop('reason'),
+                )))
+            response.data = {
+                'code': response.status_code,
+                'message': next(iter(details.values()), 'طلب غير صحيح'),
+                'details': details,
+            }
+        elif isinstance(response.data, dict):
             if 'detail' in response.data:
                 message = str(response.data['detail'])
                 details = response.data

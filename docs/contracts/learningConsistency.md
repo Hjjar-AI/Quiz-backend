@@ -20,6 +20,8 @@ Delayed evidence replays matching-content events for that question in occurrence
 
 `coverage` prefers unseen, then lower/older exposures with concept diversity; `balanced` prioritizes unseen/due; `review` prioritizes due/weak. Blueprint category quotas and clinical-case groups remain authoritative. Manual IDs, SRS ordering and fixed master sets retain their contracts. Selection/allocation share the learner transaction; exhausted filters cannot guarantee disjoint exams. Indexed exposure avoids history-JSON scans, but candidate pools are materialized; measure large-bank behavior. See [selection details](questionSelection.md).
 
+Blueprint-specific available counts and ordinary quiz starts require both `tests.use_blueprint` and `admin.blueprints`. Matching Android and Vue expose the setup source only with both grants. Android omits `question_ids` for server-selected quizzes and sends the ordered ID list for explicit practice. A provided empty list is invalid.
+
 Answered learning, including paused/discarded work and late offline uploads, drives activity/leaderboards/planner/streaks by occurrence day. Unanswered Finish adds no answered activity. Completed-session analytics retain their separate meaning. Reports distinguish answer volume, distinct questions/concepts, completed due reviews and net mastery points. Concept mastery needs at least three variants (or all for smaller concepts) and half the available variants; otherwise score remains below mastered.
 
 ## Planner scope history

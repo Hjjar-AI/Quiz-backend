@@ -3,8 +3,11 @@ import logging
 import time
 
 from django.http import HttpResponse, HttpResponseRedirect, JsonResponse
-from django.contrib.auth import logout
+from django.conf import settings
+from django.contrib.auth import BACKEND_SESSION_KEY, HASH_SESSION_KEY, SESSION_KEY, get_user_model, logout
+from django.core.exceptions import ValidationError
 from django.utils import timezone
+from django.utils.crypto import constant_time_compare
 
 from apps.users.models import ActiveSession
 
@@ -160,11 +163,39 @@ class AutoRenewMiddleware:
     def __init__(self, get_response):
         self.get_response = get_response
 
+    @staticmethod
+    def _has_inactive_session(request):
+        # ModelBackend resolves a disabled owner as anonymous. Check only a
+        # session that Django already loaded, with its original backend and hash.
+        session = request.session
+        backend = session.get(BACKEND_SESSION_KEY)
+        user_id = session.get(SESSION_KEY)
+        session_hash = session.get(HASH_SESSION_KEY)
+        if (backend != 'django.contrib.auth.backends.ModelBackend'
+                or backend not in settings.AUTHENTICATION_BACKENDS
+                or user_id is None or not isinstance(session_hash, str) or not session_hash):
+            return False
+        user_model = get_user_model()
+        try:
+            user_id = user_model._meta.pk.to_python(user_id)
+        except (TypeError, ValueError, ValidationError):
+            return False
+        user = user_model._default_manager.filter(pk=user_id, is_active=False).first()
+        return user is not None and (
+            constant_time_compare(session_hash, user.get_session_auth_hash())
+            or any(constant_time_compare(session_hash, value) for value in user.get_session_auth_fallback_hash())
+        )
+
     def __call__(self, request):
-        if request.user.is_authenticated:
-            request.user.renew_if_eligible()
-        if request.user.is_authenticated and (not request.user.is_active or request.user.is_expired):
-            inactive = not request.user.is_active
+        user = request.user
+        if user.is_authenticated:
+            user.renew_if_eligible()
+            inactive = not user.is_active
+            expired = user.is_expired
+        else:
+            inactive = request.path_info.startswith('/api/') and self._has_inactive_session(request)
+            expired = False
+        if inactive or expired:
             # Expiry applies to existing sessions too, including accounts
             # whose expiry was shortened by an administrator after login.
             logout(request)

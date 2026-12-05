@@ -639,11 +639,17 @@ class AvailableCountView(APIView):
         use_bookmarks   'true' to restrict to the caller's bookmarks
         tags_filter     comma-separated tag names
         source_document exact book title from /questions/source-books/
+        blueprint_id    active blueprint (requires both blueprint capabilities)
     """
     permission_classes = [IsAuthenticated]
 
     def get(self, request):
         filters = {}
+        blueprint_id = request.query_params.get('blueprint_id')
+        if blueprint_id is not None and not request.user.has_all_capabilities(
+            'tests.use_blueprint', 'admin.blueprints',
+        ):
+            return api_error('غير مصرح لك باستخدام نماذج الامتحان', 403, reason='BLUEPRINT_FORBIDDEN')
         source_document = request.query_params.get('source_document')
         if source_document is not None:
             if not source_document.strip() or len(source_document) > 500:
@@ -677,10 +683,10 @@ class AvailableCountView(APIView):
                 .filter(id__in=due_ids)
                 .count()
             )
-        elif request.query_params.get('blueprint_id'):
+        elif blueprint_id is not None:
             try:
                 Blueprint.objects.get(
-                    id=int(request.query_params['blueprint_id']),
+                    id=int(blueprint_id),
                     is_active=True,
                 )
             except (Blueprint.DoesNotExist, TypeError, ValueError):
