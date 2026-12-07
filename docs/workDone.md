@@ -1,5 +1,9 @@
 # Current Django source status
 
+## 2026-12-07 exam tags
+
+Updated the canonical import authoring and exports to use one `mmmyy` tag per exam. Synced all 547 Android demo rows by UUID. Verified nine CSV/JSON pairs, deterministic regeneration, manifest hashes and preservation of every non-tag question field. Build, device and live import verification remain outside this offline update. [Canonical import manifest](../import_data/import_manifest.json).
+
 ## 2026-12-05 Android and Vue contract follow-up
 
 Blueprint-specific counts and ordinary quiz starts require both blueprint grants. A verified existing session for an inactive account returns typed 401 after server sign-out, and raised nested validation errors retain readable child paths in the standard envelope. Production Python AST and Android-to-Django source route/method checks passed. Matching deployment, authorized suites and runtime/database verification remain pending. [Learning contract](contracts/learningConsistency.md#selection-activity-and-concepts) · [Recovery contract](contracts/writeRecovery.md)
