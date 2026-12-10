@@ -1,5 +1,9 @@
 # Django remaining work
 
+## 2026-12-10 review of the new source-key drafts
+
+The April 2026 study edition has 95 vetted offline rows. Fuller source material would still be needed to recover missing original choices or keys. Live import and Arabic rendering remain unverified. The January 2026 study edition has 92 reviewed offline rows. The 12 formerly deferred originals have cited study versions, and their source gaps remain documented. Live import and Arabic rendering remain unverified. Fifth-year medicine and behavioral psychology await full item-level review. [Targeted evidence and coverage](../import_data/review_runs/exams_2026_12_10/manifest.json)
+
 ## Current seven-exam reference recheck
 
 - The December 3 baseline contains 437 selected rows across seven collections. The July 2019 checkpoint covers its 98 baseline rows, including the approved Q84/Q87 repairs, and preserves the source-access limits. The later collection-specific reports record progress for the other exams, including study rows added after the baseline. [Baseline and July 2019 checkpoint](../import_data/review_runs/exams_2026_12_03/checkpoint.json).

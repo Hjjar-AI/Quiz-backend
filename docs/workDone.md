@@ -1,5 +1,29 @@
 # Current Django source status
 
+## 2026-12-10 final January Syrian Board study questions
+
+Added cited Arabic study versions for all 12 previously deferred January records. The 92-question edition preserves the 80 previous export rows, all source annotations and stable UUIDs. Verified deterministic CSV/JSON generation and membership. Live import remains unverified. [January review](../import_data/extracted_and_reviewed/syrian_board_january_2026/review/clinical_review_ar.md)
+
+## 2026-12-10 January Syrian Board study edition
+
+Reviewed all 92 numbered records against the 18-page source and relevant references. Published an 80-question Arabic study edition with original and newly written choices identified per item. Deferred 12 items, including two unsupported prior draft rows. Verified source and layout preservation, stable IDs, deterministic export, and CSV/JSON agreement. Live import and Arabic display remain unverified. [January review](../import_data/extracted_and_reviewed/syrian_board_january_2026/README.md)
+
+## 2026-12-10 exam review workflow clarification
+
+Made item-level coverage the check for moving a collection to the reviewed folder. The extraction guidance records which options in mixed study banks come from the source and which were authored. Added an April Q3 example to the collection README. [Assessment guidance](reusable-skills/book-data-extraction/references/assessment-data.md)
+
+## 2026-12-10 April Syrian Board study edition
+
+Applied minimal corrections where the supplied question could be repaired and prepared labeled study versions for all 75 previously deferred April records. Reworded 14 prior rows and preserved six byte-equivalent row objects. The separate 95-question CSV/JSON delivery preserves all source mappings and UUIDs. Verified deterministic export, CSV/JSON parity, row-level changes, and source preservation. No live import or Arabic rendering verification. [April study edition](../import_data/extracted_and_reviewed/syrian_board_april_2026/README.md)
+
+## 2026-12-10 full April Syrian Board review
+
+Reviewed the 95 April records against all 27 original PDF pages and claim-specific evidence. Delivered 20 source-key rows with Arabic explanations and references. Deferred 75 items whose sources were incomplete or whose wording or key needs resolution. Applied six transcription fixes, verified stable IDs and original keys, and regenerated identical CSV/JSON outputs from persisted authoring. The April collection is in `extracted_and_reviewed`. The other three collections retain their targeted-review status. [April review](../import_data/extracted_and_reviewed/syrian_board_april_2026/README.md)
+
+## 2026-12-10 Syrian Board and course extraction
+
+Prepared four separate source-key drafts from 12 PDFs and 505 physical pages. The extraction preserves 1,769 source records, including 272 deferred records and 70 exact repeat references. The 1,427 draft rows passed offline regeneration, CSV/JSON parity, field limits and key-mapping checks. Both Board numbering sequences reconcile. The four collection folders and their 12 original PDFs are together under `extracted_only` pending item-level review. Source hashes and draft exports were verified after relocation. Targeted reference checks cover 74 records, using Kaplan 11 as the main reference. Live import and browser verification remain pending. [Collection manifest](../import_data/review_runs/exams_2026_12_10/manifest.json)
+
 ## 2026-12-07 exam tags
 
 Updated the canonical import authoring and exports to use one `mmmyy` tag per exam. Synced all 547 Android demo rows by UUID. Verified nine CSV/JSON pairs, deterministic regeneration, manifest hashes and preservation of every non-tag question field. Build, device and live import verification remain outside this offline update. [Canonical import manifest](../import_data/import_manifest.json).
