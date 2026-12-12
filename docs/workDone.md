@@ -1,5 +1,65 @@
 # Current Django source status
 
+## 2026-12-12 Fifth-year questions in the Android demo
+
+Exported the 473 reviewed MedYear5 questions to the standalone demo, including the 22 additions. The snapshot uses six topic categories and retains the reviewed source data and UUID-derived question identities. The regeneration command reads the reviewed exports and checks coverage and identity collisions. [Demo data and regeneration](../../Android/docs/guides/native-ui.md#learner-demo)
+
+## 2026-12-11 Fifth-year withheld study questions resolved
+
+Reviewed the seven source appearances directly on the PDFs. Added three cited Arabic study questions and linked the other four appearances to them. The updated 473-question edition includes historical ICD-10 duration, a situational clue in erectile dysfunction, and overdose risk from uncertain opioid composition. Verified CSV/JSON parity, regeneration and topic membership. [Supplement review](../import_data/extracted_and_reviewed/medicine_year_5/review/dorat_2025/README.md) · [Topic exports](../import_data/extracted_and_reviewed/medicine_year_5/study_edition/by_topic/README.md)
+
+## 2026-12-11 Fifth-year topic folders
+
+Organized the 470 reviewed Arabic questions into six topic folders, including the 19 additions and three revised questions from the 2025 supplement. Verified that every UUID appears once across the six folders and that each export reproduces the reviewed row exactly. [Topic folders and export index](../import_data/extracted_and_reviewed/medicine_year_5/study_edition/by_topic/README.md).
+
+## 2026-12-11 Fifth-year 2025 supplement review
+
+Reviewed five PDFs with 941 source appearances. Added 19 cited study questions and revised 3 with their existing UUIDs, bringing the complete edition to 470. Linked 912 appearances to study versions and documented 7 source appearances withheld from grading. Verified original files, preserved identities and stable offline regeneration. [Supplement review](../import_data/extracted_and_reviewed/medicine_year_5/review/dorat_2025/README.md) · [Complete export validation](../import_data/extracted_and_reviewed/medicine_year_5/study_edition/complete/review/validation.json)
+
+## 2026-12-11 Fifth-year medicine review completed
+
+Reviewed the remaining 434 source records and two separately printed questions recovered from merged records. Parts 11–13 add 128 cited Arabic study questions and 308 source references. The collection now reconciles all 1,205 inventoried records to 451 study questions and 754 source references, including two answer-explanation fragments, with zero study deferrals. Verified original files, stable UUIDs, identical CSV/JSON contents and reproducible export before relocating the collection. Live import and Arabic rendering remain unverified. [Reviewed collection](../import_data/extracted_and_reviewed/medicine_year_5/README.md) · [Complete export validation](../import_data/extracted_and_reviewed/medicine_year_5/study_edition/complete/review/validation.json)
+
+## 2026-12-11 Fifth-year medicine Parts 8–10
+
+Reviewed 250 source items and delivered 107 cited Arabic study questions with 143 repeat references. The three parts cover personality and child development, sleep and cognition, and substance use and gambling. Recovered two separately printed questions from merged records and verified the correction in the retained layouts and page images. Verified stable identities, original PDF and draft hashes, CSV/JSON parity and reproducible offline export. Live import and Arabic rendering remain unverified. [Collection checkpoints](../import_data/extracted_and_reviewed/medicine_year_5/README.md) · [Source recoveries](../import_data/extracted_and_reviewed/medicine_year_5/review/source_recoveries.json)
+
+## 2026-12-11 Fifth-year medicine Part 7
+
+Reviewed 65 source items on psychosis treatment and benzodiazepine safety, delivering 29 cited Arabic study questions and 36 repeat references. Resolved six former source-key deferrals for study use, including two printed illustrations with one shared text question. Verified stable UUIDs, reproducibility, CSV/JSON parity and preservation of Parts 1–6. Live import and Arabic rendering remain unverified. [Fifth-year medicine Part 7](../import_data/extracted_and_reviewed/medicine_year_5/review/parts/07_psychosis_treatment_ar.md)
+
+## 2026-12-11 Fifth-year medicine Part 6
+
+Reviewed 153 source items on psychosis and schizophrenia, delivering 51 cited Arabic study questions and 102 repeat references. Recovered a printed key from a merged extraction and documented conflicting key letters and stem polarity in the original PDFs. Verified stable UUIDs, reproducibility, CSV/JSON parity and preservation of Parts 1–5. Live import and Arabic rendering remain unverified. [Fifth-year medicine Part 6](../import_data/extracted_and_reviewed/medicine_year_5/review/parts/06_psychosis_and_schizophrenia_ar.md)
+
+## 2026-12-11 Fifth-year medicine Part 5
+
+Reviewed 32 source items on OCD and related disorders and delivered 15 cited Arabic study questions with 17 repeat references. Verified the printed lamotrigine discrepancy in two PDFs and replaced the graded question with an FDA-label-based indication question. Verified stable UUIDs, reproducibility, CSV/JSON parity and preservation of Parts 1–4. Live import and Arabic rendering remain unverified. [Fifth-year medicine Part 5](../import_data/extracted_and_reviewed/medicine_year_5/review/parts/05_ocd_and_related_ar.md)
+
+## 2026-12-11 Fifth-year medicine Part 4
+
+Reviewed 94 source items on anxiety, panic, phobias and separation anxiety and delivered 37 cited Arabic study questions with 57 repeat references. Verified the shared banks and keys for 15 matching items across three PDFs and reconstructed the five-case combined source exercise. Verified stable UUIDs, reproducibility, CSV/JSON parity and preservation of Parts 1–3. Live import and Arabic rendering remain unverified. [Fifth-year medicine Part 4](../import_data/extracted_and_reviewed/medicine_year_5/review/parts/04_anxiety_ar.md)
+
+## 2026-12-11 Fifth-year medicine Part 3
+
+Reviewed 47 source items on functional neurological symptoms, factitious disorder, depersonalization and selected trauma-related questions. Delivered 22 Arabic study questions and 25 repeat references. Confirmed an incomplete PTSD option in the printed source and revised the functional symptom vignettes to reflect positive diagnostic signs and appropriate assessment. Verified stable UUIDs, reproducibility, CSV/JSON parity and preservation of Parts 1–2. Live import and Arabic rendering remain unverified. [Fifth-year medicine Part 3](../import_data/extracted_and_reviewed/medicine_year_5/review/parts/03_functional_and_trauma_ar.md)
+
+## 2026-12-11 Fifth-year medicine Part 2
+
+Reviewed 64 source items on bipolar and mood disorders. Delivered 24 cited Arabic study questions and 40 repeat references. Verified conflicting directives, recovered the original options in two source variants, and linked follow-up prompts to their source cases. Verified stable UUIDs, reproducibility, CSV/JSON parity and preservation of Part 1. Live import and Arabic rendering remain unverified. [Fifth-year medicine Part 2](../import_data/extracted_and_reviewed/medicine_year_5/review/parts/02_mood_disorders_ar.md)
+
+## 2026-12-10 Fifth-year medicine Part 1
+
+Reviewed 64 source items on psychiatric emergencies and related treatments. Delivered 38 cited Arabic study questions with 26 repeat references. Kept the original keys, source IDs and earlier source-key draft. Verified all seven source PDF hashes, reproduced the 368 retained layout pages, and verified stable UUIDs, reproducibility and CSV/JSON parity for Part 1. The rest of the folder is pending and live import and Arabic rendering remain unverified. [Fifth-year medicine Part 1](../import_data/extracted_and_reviewed/medicine_year_5/review/parts/01_acute_psychiatry_ar.md)
+
+## 2026-12-10 Behavioral Psychology follow-up
+
+Added cited Arabic study versions for all 46 earlier deferrals. The collection now has 288 offline questions and 115 repeat references across 403 source items. The review identifies options added for study and retains the original wording and key annotations. Verified that the 242 earlier study rows, UUIDs, repeat links and all three source PDFs were preserved. The CSV and JSON match and regenerate offline. Live import and Arabic rendering remain unverified. [Behavioral Psychology review](../import_data/extracted_and_reviewed/behavioral_psychology/README.md)
+
+## 2026-12-10 Behavioral Psychology review
+
+Reviewed 403 items across three PDFs, including 22 previously omitted source items. Delivered 242 Arabic study questions and audited 115 repeat links and 46 deferrals. Consulted both APA organizations as applicable alongside Kaplan 11 and other claim-specific references. Verified stable existing UUIDs, PDF and layout preservation, reproducible exports and offline parity. Live import and Arabic rendering remain unverified. [Behavioral Psychology review](../import_data/extracted_and_reviewed/behavioral_psychology/README.md)
+
 ## 2026-12-10 final January Syrian Board study questions
 
 Added cited Arabic study versions for all 12 previously deferred January records. The 92-question edition preserves the 80 previous export rows, all source annotations and stable UUIDs. Verified deterministic CSV/JSON generation and membership. Live import remains unverified. [January review](../import_data/extracted_and_reviewed/syrian_board_january_2026/review/clinical_review_ar.md)
